@@ -43,3 +43,6 @@ vim.o.confirm = true
 
 vim.o.tabstop = 4
 vim.o.shiftwidth = 0
+
+-- Load project .nvim.lua files (asks to :trust each new one)
+vim.o.exrc = true
